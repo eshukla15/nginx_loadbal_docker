@@ -1,17 +1,21 @@
 services:
   app1:
-    image: express-lb
+    build: .
+    image: nodejs-lb-app:1
     environment:
       - INSTANCE_ID=1
       - PORT=4500
 
   app2:
-    image: express-lb
+    build: .
+    image: nodejs-lb-app:2
     environment:
       - INSTANCE_ID=2
       - PORT=4501
+
   app3:
-    image: express-lb
+    build: .
+    image: nodejs-lb-app:3
     environment:
       - INSTANCE_ID=3
       - PORT=4502
